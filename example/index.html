@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>VibraKit for Electron</title>
+<link rel="stylesheet" href="style.css">
+
+<header>
+  <div>
+    <h1>VibraKit <span>for Electron</span></h1>
+    <p>iPhone haptics on your trackpad. Rest your hand next to it: no finger needed.</p>
+  </div>
+  <output id="status"></output>
+</header>
+
+<h2>Feedback</h2>
+<section id="feedback"></section>
+
+<h2>Vibrations</h2>
+<section id="vibrations"></section>
+
+<h2>navigator.vibrate</h2>
+<form id="web">
+  <label>navigator.vibrate(<input id="pattern" value="[80, 60, 80, 60, 300]" spellcheck="false">)</label>
+  <button>Run</button>
+</form>
+
+<script src="renderer.js"></script>
+</html>

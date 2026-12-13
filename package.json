@@ -1,0 +1,59 @@
+{
+  "name": "electron-vibrakit",
+  "version": "1.0.0",
+  "description": "iPhone-style haptics for Electron apps, on the Mac trackpad. No finger required.",
+  "license": "MIT",
+  "author": "VibraKit contributors",
+  "homepage": "https://github.com/Halqq/electron-vibrakit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Halqq/electron-vibrakit.git"
+  },
+  "bugs": "https://github.com/Halqq/electron-vibrakit/issues",
+  "keywords": [
+    "electron",
+    "haptics",
+    "haptic-feedback",
+    "vibration",
+    "vibrate",
+    "trackpad",
+    "force-touch",
+    "macos",
+    "ahap",
+    "core-haptics"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./renderer": {
+      "types": "./renderer.d.ts"
+    },
+    "./preload": "./preload.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "renderer.d.ts",
+    "preload.js",
+    "lib",
+    "prebuilds"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "./scripts/build.sh && node scripts/presets.js",
+    "start": "electron example/main.js",
+    "test": "node --test test/*.test.js",
+    "test:electron": "electron test/electron/main.js"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "node-api-headers": "^1.9.0"
+  }
+}

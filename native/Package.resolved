@@ -1,0 +1,15 @@
+{
+  "originHash" : "99f310c24b93f2ab125dbb6fc6178e5993aae359ad6510584e6cc6b8c857fb53",
+  "pins" : [
+    {
+      "identity" : "vibrakit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Halqq/VibraKit",
+      "state" : {
+        "revision" : "f55e6a972d4fc10b1132af200a03849608e012af",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

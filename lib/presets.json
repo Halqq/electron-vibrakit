@@ -1,0 +1,219 @@
+{
+  "light": {
+    "events": [
+      {"time": 0, "intensity": 0.35, "sharpness": 0.55}
+    ]
+  },
+  "medium": {
+    "events": [
+      {"time": 0, "intensity": 0.65, "sharpness": 0.5}
+    ]
+  },
+  "heavy": {
+    "events": [
+      {"time": 0, "intensity": 1, "sharpness": 0.45}
+    ]
+  },
+  "soft": {
+    "events": [
+      {"time": 0, "intensity": 0.7, "sharpness": 0}
+    ]
+  },
+  "rigid": {
+    "events": [
+      {"time": 0, "intensity": 0.8, "sharpness": 1}
+    ]
+  },
+  "selection": {
+    "events": [
+      {"time": 0, "intensity": 0.2, "sharpness": 0.9}
+    ]
+  },
+  "success": {
+    "events": [
+      {"time": 0, "intensity": 0.5, "sharpness": 0.5},
+      {"time": 0.13, "intensity": 1, "sharpness": 0.65}
+    ]
+  },
+  "warning": {
+    "events": [
+      {"time": 0, "intensity": 0.95, "sharpness": 0.4},
+      {"time": 0.21, "intensity": 0.55, "sharpness": 0.4}
+    ]
+  },
+  "error": {
+    "events": [
+      {"time": 0, "intensity": 0.65, "sharpness": 0.7},
+      {"time": 0.085, "intensity": 0.65, "sharpness": 0.7},
+      {"time": 0.17, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.3, "intensity": 0.5, "sharpness": 0.4}
+    ]
+  },
+  "accent": {
+    "events": [
+      {"time": 0, "intensity": 0.8, "sharpness": 0.7},
+      {"time": 0.14, "intensity": 0.8, "sharpness": 0.7},
+      {"time": 0.28, "intensity": 1, "sharpness": 0.7},
+      {"time": 0.3, "duration": 0.45, "intensity": 0.9, "sharpness": 0.4}
+    ]
+  },
+  "alert": {
+    "events": [
+      {"time": 0, "duration": 0.28, "intensity": 0.9, "sharpness": 0.6},
+      {"time": 0.42, "duration": 0.28, "intensity": 0.9, "sharpness": 0.6},
+      {"time": 0.84, "duration": 0.28, "intensity": 0.9, "sharpness": 0.6}
+    ]
+  },
+  "heartbeat": {
+    "events": [
+      {"time": 0, "intensity": 0.7, "sharpness": 0.1},
+      {"time": 0.16, "intensity": 1, "sharpness": 0.2},
+      {"time": 0.9, "intensity": 0.7, "sharpness": 0.1},
+      {"time": 1.06, "intensity": 1, "sharpness": 0.2},
+      {"time": 1.8, "intensity": 0.7, "sharpness": 0.1},
+      {"time": 1.96, "intensity": 1, "sharpness": 0.2}
+    ]
+  },
+  "quick": {
+    "events": [
+      {"time": 0, "duration": 0.09, "intensity": 1, "sharpness": 0.7},
+      {"time": 0.18, "duration": 0.09, "intensity": 1, "sharpness": 0.7}
+    ]
+  },
+  "rapid": {
+    "events": [
+      {"time": 0, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.12, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.24, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.36, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.48, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.6, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.72, "duration": 0.06, "intensity": 1, "sharpness": 0.8},
+      {"time": 0.84, "duration": 0.06, "intensity": 1, "sharpness": 0.8}
+    ]
+  },
+  "sos": {
+    "events": [
+      {"time": 0, "duration": 0.09, "intensity": 1, "sharpness": 0.6},
+      {"time": 0.18, "duration": 0.09, "intensity": 1, "sharpness": 0.6},
+      {"time": 0.36, "duration": 0.09, "intensity": 1, "sharpness": 0.6},
+      {"time": 0.72, "duration": 0.27, "intensity": 1, "sharpness": 0.6},
+      {"time": 1.08, "duration": 0.27, "intensity": 1, "sharpness": 0.6},
+      {"time": 1.44, "duration": 0.27, "intensity": 1, "sharpness": 0.6},
+      {"time": 1.98, "duration": 0.09, "intensity": 1, "sharpness": 0.6},
+      {"time": 2.16, "duration": 0.09, "intensity": 1, "sharpness": 0.6},
+      {"time": 2.34, "duration": 0.09, "intensity": 1, "sharpness": 0.6}
+    ]
+  },
+  "staccato": {
+    "events": [
+      {"time": 0, "intensity": 1, "sharpness": 0.9},
+      {"time": 0.13, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 0.26, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 0.39, "intensity": 0.75, "sharpness": 0.9},
+      {"time": 0.6, "intensity": 1, "sharpness": 0.9},
+      {"time": 0.73, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 0.86, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 0.99, "intensity": 0.75, "sharpness": 0.9},
+      {"time": 1.2, "intensity": 1, "sharpness": 0.9},
+      {"time": 1.33, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 1.46, "intensity": 0.5, "sharpness": 0.9},
+      {"time": 1.59, "intensity": 0.75, "sharpness": 0.9}
+    ]
+  },
+  "symphony": {
+    "events": [
+      {"time": 0, "duration": 1.5, "intensity": 1, "sharpness": 0.1},
+      {"time": 0.5, "intensity": 0.6, "sharpness": 0.6},
+      {"time": 0.8, "intensity": 0.7, "sharpness": 0.6},
+      {"time": 1.05, "intensity": 0.8, "sharpness": 0.7},
+      {"time": 1.25, "intensity": 0.9, "sharpness": 0.7},
+      {"time": 1.4, "intensity": 1, "sharpness": 0.8},
+      {"time": 1.75, "intensity": 1, "sharpness": 0.3}
+    ],
+    "curves": [
+      {"parameter": "intensity", "time": 0, "points": [{"time": 0, "value": 0.05}, {"time": 0.9, "value": 0.55}, {"time": 1.45, "value": 1}, {"time": 1.7, "value": 1}]},
+      {"parameter": "sharpness", "time": 0, "points": [{"time": 0, "value": 0}, {"time": 1.45, "value": 0.6}, {"time": 1.5, "value": 0}]}
+    ]
+  },
+  "ring": {
+    "events": [
+      {"time": 0, "duration": 1.2, "intensity": 1, "sharpness": 0.5}
+    ]
+  },
+  "knock": {
+    "events": [
+      {"time": 0, "intensity": 1, "sharpness": 0.35},
+      {"time": 0.26, "intensity": 1, "sharpness": 0.35},
+      {"time": 0.39, "intensity": 1, "sharpness": 0.35},
+      {"time": 0.52, "intensity": 1, "sharpness": 0.35},
+      {"time": 0.78, "intensity": 1, "sharpness": 0.35},
+      {"time": 1.3, "intensity": 1, "sharpness": 0.35},
+      {"time": 1.56, "intensity": 1, "sharpness": 0.35}
+    ]
+  },
+  "gallop": {
+    "events": [
+      {"time": 0, "intensity": 0.6, "sharpness": 0.2},
+      {"time": 0.1, "intensity": 0.4, "sharpness": 0.2},
+      {"time": 0.2, "intensity": 1, "sharpness": 0.3},
+      {"time": 0.46, "intensity": 0.6, "sharpness": 0.2},
+      {"time": 0.56, "intensity": 0.4, "sharpness": 0.2},
+      {"time": 0.66, "intensity": 1, "sharpness": 0.3},
+      {"time": 0.92, "intensity": 0.6, "sharpness": 0.2},
+      {"time": 1.02, "intensity": 0.4, "sharpness": 0.2},
+      {"time": 1.12, "intensity": 1, "sharpness": 0.3},
+      {"time": 1.38, "intensity": 0.6, "sharpness": 0.2},
+      {"time": 1.48, "intensity": 0.4, "sharpness": 0.2},
+      {"time": 1.58, "intensity": 1, "sharpness": 0.3},
+      {"time": 1.84, "intensity": 0.6, "sharpness": 0.2},
+      {"time": 1.94, "intensity": 0.4, "sharpness": 0.2},
+      {"time": 2.04, "intensity": 1, "sharpness": 0.3}
+    ]
+  },
+  "riser": {
+    "events": [
+      {"time": 0, "intensity": 0.1, "sharpness": 0},
+      {"time": 0.079, "intensity": 0.115, "sharpness": 0.025},
+      {"time": 0.156, "intensity": 0.13, "sharpness": 0.05},
+      {"time": 0.231, "intensity": 0.145, "sharpness": 0.075},
+      {"time": 0.304, "intensity": 0.16, "sharpness": 0.1},
+      {"time": 0.375, "intensity": 0.175, "sharpness": 0.125},
+      {"time": 0.444, "intensity": 0.19, "sharpness": 0.15},
+      {"time": 0.511, "intensity": 0.205, "sharpness": 0.175},
+      {"time": 0.576, "intensity": 0.22, "sharpness": 0.2},
+      {"time": 0.639, "intensity": 0.235, "sharpness": 0.225},
+      {"time": 0.7, "intensity": 0.25, "sharpness": 0.25},
+      {"time": 0.759, "intensity": 0.265, "sharpness": 0.275},
+      {"time": 0.816, "intensity": 0.28, "sharpness": 0.3},
+      {"time": 0.871, "intensity": 0.295, "sharpness": 0.325},
+      {"time": 0.924, "intensity": 0.31, "sharpness": 0.35},
+      {"time": 0.975, "intensity": 0.325, "sharpness": 0.375},
+      {"time": 1.024, "intensity": 0.34, "sharpness": 0.4},
+      {"time": 1.071, "intensity": 0.355, "sharpness": 0.425},
+      {"time": 1.116, "intensity": 0.37, "sharpness": 0.45},
+      {"time": 1.159, "intensity": 0.385, "sharpness": 0.475},
+      {"time": 1.2, "intensity": 0.4, "sharpness": 0.5},
+      {"time": 1.239, "intensity": 0.415, "sharpness": 0.525},
+      {"time": 1.276, "intensity": 0.43, "sharpness": 0.55},
+      {"time": 1.311, "intensity": 0.445, "sharpness": 0.575},
+      {"time": 1.344, "intensity": 0.46, "sharpness": 0.6},
+      {"time": 1.375, "intensity": 0.475, "sharpness": 0.625},
+      {"time": 1.404, "intensity": 0.49, "sharpness": 0.65},
+      {"time": 1.431, "intensity": 0.505, "sharpness": 0.675},
+      {"time": 1.456, "intensity": 0.52, "sharpness": 0.7},
+      {"time": 1.479, "intensity": 0.535, "sharpness": 0.725},
+      {"time": 1.5, "intensity": 0.55, "sharpness": 0.75},
+      {"time": 1.519, "intensity": 0.565, "sharpness": 0.775},
+      {"time": 1.536, "intensity": 0.58, "sharpness": 0.8},
+      {"time": 1.551, "intensity": 0.595, "sharpness": 0.825},
+      {"time": 1.564, "intensity": 0.61, "sharpness": 0.85},
+      {"time": 1.575, "intensity": 0.625, "sharpness": 0.875},
+      {"time": 1.584, "intensity": 0.64, "sharpness": 0.9},
+      {"time": 1.591, "intensity": 0.655, "sharpness": 0.925},
+      {"time": 1.596, "intensity": 0.67, "sharpness": 0.95},
+      {"time": 1.599, "intensity": 0.685, "sharpness": 0.975},
+      {"time": 1.68, "intensity": 1, "sharpness": 0.2}
+    ]
+  }
+}
